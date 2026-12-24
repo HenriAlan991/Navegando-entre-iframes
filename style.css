@@ -3,7 +3,7 @@
     overflow: auto;
 }
 :root{
-    --n: 400px;
+    --n: 31vw;
 }
 iframe{
     border: 2px solid black;
