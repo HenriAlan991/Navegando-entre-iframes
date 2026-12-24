@@ -1,9 +1,16 @@
 *{
     font-family: Arial, Helvetica, sans-serif;
+    overflow: auto;
+}
+:root{
+    --n: 400px;
 }
 iframe{
     border: 2px solid black;
     border-radius: 6px;
-    width: 95vw;
+    width: var(--n);
+    height: var(--n);
+    display: block;
     margin: 0 auto;
+    
 }
